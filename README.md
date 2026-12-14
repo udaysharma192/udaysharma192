@@ -1,53 +1,26 @@
-# 👋 Hi, I'm Uday Sharma  
-### Python & Django Developer | Full-Stack Web Developer  
+# 👋 Hi, I'm Uday Sharma
 
-I build scalable and user-friendly web applications using **Python, Django, MySQL, HTML, CSS, and JavaScript**.  
-I enjoy turning ideas into working products with clean architecture, maintainable code, and simple UI.
+### Lead AI Filmmaking Artist at Gamics Studios | GenAI Artist
 
----
+Across 10+ major AI film projects, I help create consistent characters and visual continuity, produce cinematic AI images and videos with effects, and carry edits from production through final delivery.
 
-## 🚀 About Me
-- 🔧 Full-stack developer with strong backend focus  
-- ⚡ Quick learner who adapts fast and solves problems logically  
-- 📚 Interested in backend engineering, web applications & product development  
-- 🌱 Currently sharpening my Django skills and preparing for web developer roles  
-- 📍 Based in Indore, India  
+## 🎬 AI Filmmaking
 
----
+LinkedIn posts highlight productions including:
 
-## 🔨 Tech Stack
-**Languages:** Python, JavaScript  
-**Frameworks:** Django  
-**Frontend:** HTML, CSS, Bootstrap  
-**Database:** MySQL, SQLite  
-**Tools & Others:** Git, GitHub, REST basics, Deployment on Render/PythonAnywhere  
+- **One Night with the Alpha** — A 90-minute AI series released on Kuku TV. A LinkedIn post reported it reached #1 in Kuku TV’s AI Drama “Hottest Shows,” #6 in the ranking, and 1.4M displayed views.
+- **Shakuni: The Silent Revenge** — An AI-generated Mahabharat movie from Gamics Studios.
 
----
+## 💻 Development
 
-## 📘 Featured Project  
-### **📚 Book Publishing & Reading Platform (Django)**  
-A full-stack web application where authors can **write or upload books**, including **public-domain titles**, and readers can explore them with a smooth reading interface.  
-The platform includes:  
-- 🔐 User authentication (signup/login/logout)  
-- 📝 Author dashboard for writing & uploading books  
-- 📖 Reader interface for browsing & reading content  
-- ❤️ Like, 🔄 follow, 💬 messaging, and save/bookmark features  
-- 📤 Media upload handling for book files  
-- 👥 User interaction system similar to social platforms  
+Alongside filmmaking, I build software projects:
 
-This project demonstrates full CRUD operations, Django ORM, relational models, authentication, media management, and clean backend logic.
-
-🔗 **Repo:** *(Coming soon — will add once code is cleaned & uploaded)*  
-🔗 **Live Demo:** *(Will be added after deployment)*  
-
----
+- **Book Library & Reading Platform** — A Django app where authors can write or upload books and readers can read, like, follow authors, message, and bookmark books.
+- **[Encore](https://github.com/udaysharma192/encore)** — An event discovery and ticket-booking app.
+- **[Multiplay Video Canvas](https://github.com/udaysharma192/multiplay-video-canvas)** — A visual canvas for arranging and playing multiple videos side by side.
 
 ## 🌐 Connect With Me
-- **Email:** udaysharmamailme@gmail.com  
-- **LinkedIn:** https://www.linkedin.com/in/udaysharma192  
-- **Portfolio:** [uday sharma](https://udaysharma192.github.io)  
 
----
-
-### ⚡ Fun Fact  
-I love building ideas fast — if something interests me, I start coding it the same day.
+- **Email:** udaysharmamailme@gmail.com
+- **LinkedIn:** [udaysharma192](https://www.linkedin.com/in/udaysharma192)
+- **Portfolio:** [udaysharma192.github.io](https://udaysharma192.github.io)
