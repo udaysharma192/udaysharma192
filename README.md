@@ -6,9 +6,10 @@ Across 10+ major AI film projects, I help create consistent characters and visua
 
 ## 🎬 AI Filmmaking
 
-LinkedIn posts highlight productions including:
+Selected projects from my AI filmmaking work:
 
 - **One Night with the Alpha** — A 90-minute AI series released on Kuku TV. A LinkedIn post reported it reached #1 in Kuku TV’s AI Drama “Hottest Shows,” #6 in the ranking, and 1.4M displayed views.
+- **Hanuman Ji — AI mythology sequence** — Contributed to the final video in an AI filmmaking series, featuring Hanuman Ji in a fiery cityscape. [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7500878357107105792/)
 - **Shakuni: The Silent Revenge** — An AI-generated Mahabharat movie from Gamics Studios.
 
 ## 💻 Development
